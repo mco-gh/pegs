@@ -1,7 +1,7 @@
 {
-  "id": "/code/",
-  "name": "Code",
-  "short_name": "Code",
+  "id": "/pegs/",
+  "name": "Pegs",
+  "short_name": "Pegs",
   "description": "Crack the code before your friend cracks yours. Guesses travel directly between your two browsers.",
   "lang": "en",
   "start_url": "./",

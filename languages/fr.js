@@ -52,7 +52,7 @@ export default {
     'help.sendCode': 'Envoyez le code (ou le lien) à votre adversaire.',
     'help.bot': 'Personne avec qui jouer ? Choisissez Facile, Moyen ou Difficile, puis <strong>Jouer contre l’ordinateur</strong>. Tout se passe ici, dans votre navigateur.',
     'help.playing': 'Le jeu',
-    'help.privacy': 'Code est une page statique. Un serveur public <a href="https://peerjs.com/" target="_blank" rel="noopener">PeerJS</a> met vos deux navigateurs en relation grâce au code de la partie ; ensuite, les essais, la discussion, la vidéo et le son circulent directement entre vous par WebRTC. Les parties, les discussions et les appels ne sont pas enregistrés ; seuls vos réglages sont conservés, dans ce navigateur. Comme tout mco.dev, cette page compte les visites, sans cookies. Voir la <a href="https://mco.dev/privacy/#code" target="_blank" rel="noopener">page sur la confidentialité</a>.',
+    'help.privacy': 'Pegs est une page statique. Un serveur public <a href="https://peerjs.com/" target="_blank" rel="noopener">PeerJS</a> met vos deux navigateurs en relation grâce au code de la partie ; ensuite, les essais, la discussion, la vidéo et le son circulent directement entre vous par WebRTC. Les parties, les discussions et les appels ne sont pas enregistrés ; seuls vos réglages sont conservés, dans ce navigateur. Comme tout mco.dev, cette page compte les visites, sans cookies. Voir la <a href="https://mco.dev/privacy/#pegs" target="_blank" rel="noopener">page sur la confidentialité</a>.',
     'gotIt': 'Compris',
     'leave.title': 'Quitter cette partie ?',
     'leave.friend': 'La partie se termine pour vous deux et ne pourra pas être reprise.',
@@ -102,8 +102,8 @@ export default {
     'lost.link': 'La liaison avec votre adversaire a été coupée. Si votre adversaire est toujours là, la partie aussi.',
 
     // Lobby
-    'title': 'Code — percez le code, où que vous soyez',
-    'about.open': 'À propos de Code',
+    'title': 'Pegs — percez le code, où que vous soyez',
+    'about.open': 'À propos de Pegs',
     'hero': 'Percez le code, <em>où</em> que vous soyez.',
     'intro': 'Cachez une rangée secrète de couleurs, puis faites la course avec un ami pour percer le code de l’autre. Le moins d’essais l’emporte. Sans inscription ni téléchargement : lancez une partie et partagez le code.',
     'pickLevel': 'Choisissez un niveau',

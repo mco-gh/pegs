@@ -52,7 +52,7 @@ export default {
     'help.sendCode': 'Send the code (or the link) to your friend.',
     'help.bot': 'No one to play? Pick Easy, Medium or Hard and choose <strong>Play the computer</strong>. It plays right here in your browser.',
     'help.playing': 'Playing',
-    'help.privacy': 'Code is a static page. A public <a href="https://peerjs.com/" target="_blank" rel="noopener">PeerJS</a> server introduces your two browsers using the game code; after that, guesses, chat, video and audio travel directly between you over WebRTC. Games, chats and calls aren’t recorded, and only your settings are saved, in this browser. Like all of mco.dev, this page counts visits, without cookies. See the <a href="https://mco.dev/privacy/#code" target="_blank" rel="noopener">privacy page</a>.',
+    'help.privacy': 'Pegs is a static page. A public <a href="https://peerjs.com/" target="_blank" rel="noopener">PeerJS</a> server introduces your two browsers using the game code; after that, guesses, chat, video and audio travel directly between you over WebRTC. Games, chats and calls aren’t recorded, and only your settings are saved, in this browser. Like all of mco.dev, this page counts visits, without cookies. See the <a href="https://mco.dev/privacy/#pegs" target="_blank" rel="noopener">privacy page</a>.',
     'gotIt': 'Got it',
     'leave.title': 'Leave this game?',
     'leave.friend': 'The game ends for both of you and can’t be resumed.',
@@ -102,8 +102,8 @@ export default {
     'lost.link': 'The link to your opponent dropped. The game is still there if they are.',
 
     // Lobby
-    'title': 'Code — crack the code, wherever you are',
-    'about.open': 'About Code',
+    'title': 'Pegs — crack the code, wherever you are',
+    'about.open': 'About Pegs',
     'hero': 'Crack the code, <em>wherever</em> you are.',
     'intro': 'Hide a secret row of colors, then race a friend to crack each other’s. Fewest tries wins. No sign-up, no downloads: start a game and share the code.',
     'pickLevel': 'Pick a level',

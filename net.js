@@ -111,7 +111,7 @@ export function openLink({ code, host, on }) {
       if (!host) return c.close();
       const id = c.metadata?.id;
       if (conn && id !== guest) {
-        // Code is for two. Tell the newcomer, then let them go.
+        // Pegs is for two. Tell the newcomer, then let them go.
         c.on('open', () => { c.send({ t: 'full' }); setTimeout(() => c.close(), 500); });
         return;
       }

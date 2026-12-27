@@ -1,7 +1,7 @@
-# Code
+# Pegs
 
 Static web app: no build step, no runtime dependencies. See README.md for the layout.
-Everything committed here is public at https://mco.dev/code/, including this file and the tests.
+Everything committed here is public at https://mco.dev/pegs/, including this file and the tests.
 
 ## Tests
 

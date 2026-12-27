@@ -52,7 +52,7 @@ export default {
     'help.sendCode': 'Schick den Code (oder den Link) deinem Gegenüber.',
     'help.bot': 'Niemand zum Spielen da? Wähle Leicht, Mittel oder Schwer und dann <strong>Gegen Computer spielen</strong>. Er spielt direkt hier in deinem Browser.',
     'help.playing': 'So wird gespielt',
-    'help.privacy': 'Code ist eine statische Seite. Ein öffentlicher <a href="https://peerjs.com/" target="_blank" rel="noopener">PeerJS</a>-Server bringt eure beiden Browser über den Spielcode zusammen; danach laufen Versuche, Chat, Video und Ton direkt zwischen euch über WebRTC. Spiele, Chats und Anrufe werden nicht aufgezeichnet; nur deine Einstellungen werden gespeichert, in diesem Browser. Wie überall auf mco.dev zählt diese Seite Besuche, ohne Cookies. Siehe die <a href="https://mco.dev/privacy/#code" target="_blank" rel="noopener">Datenschutzseite</a>.',
+    'help.privacy': 'Pegs ist eine statische Seite. Ein öffentlicher <a href="https://peerjs.com/" target="_blank" rel="noopener">PeerJS</a>-Server bringt eure beiden Browser über den Spielcode zusammen; danach laufen Versuche, Chat, Video und Ton direkt zwischen euch über WebRTC. Spiele, Chats und Anrufe werden nicht aufgezeichnet; nur deine Einstellungen werden gespeichert, in diesem Browser. Wie überall auf mco.dev zählt diese Seite Besuche, ohne Cookies. Siehe die <a href="https://mco.dev/privacy/#pegs" target="_blank" rel="noopener">Datenschutzseite</a>.',
     'gotIt': 'Verstanden',
     'leave.title': 'Dieses Spiel verlassen?',
     'leave.friend': 'Das Spiel endet für euch beide und lässt sich nicht fortsetzen.',
@@ -102,8 +102,8 @@ export default {
     'lost.link': 'Die Verbindung zu deinem Gegenüber ist abgebrochen. Ist es noch da, gibt es auch das Spiel noch.',
 
     // Lobby
-    'title': 'Code – knack den Code, wo immer du bist',
-    'about.open': 'Über Code',
+    'title': 'Pegs – knack den Code, wo immer du bist',
+    'about.open': 'Über Pegs',
     'hero': 'Knack den Code, <em>wo</em> immer du bist.',
     'intro': 'Versteck eine geheime Farbreihe und knackt dann um die Wette den Code des anderen. Wer weniger Versuche braucht, gewinnt. Ohne Anmeldung, ohne Download: Starte ein Spiel und teile den Code.',
     'pickLevel': 'Wähle eine Stufe',

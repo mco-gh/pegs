@@ -1,4 +1,4 @@
-// Building blocks for drawing Code: code pegs, the little scoring pegs, and rows.
+// Building blocks for drawing Pegs: code pegs, the little scoring pegs, and rows.
 import { t } from './i18n.js';
 
 const el = (tag, className, text) => Object.assign(document.createElement(tag), { className, textContent: text ?? '' });

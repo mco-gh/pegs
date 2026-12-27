@@ -1,4 +1,4 @@
-// Code: the page logic. rules.js knows the game, pegs.js draws, net.js connects;
+// Pegs: the page logic. rules.js knows the game, pegs.js draws, net.js connects;
 // this file runs the lobby, the rounds, chat, video and settings.
 import * as Rules from './rules.js';
 import { colorName, peg, keys, row, slot } from './pegs.js';
@@ -6,6 +6,7 @@ import { openLink, newCode, cleanCode } from './net.js';
 import { openBot, LEVELS as BOT_LEVELS } from './bot.js';
 import { languagePicker, startLanguage, t, tn } from './i18n.js';
 
+// Saved settings keep the names they had when the game was called Code, so nobody loses theirs.
 startLanguage('code:lang');
 
 const $ = (id) => document.getElementById(id);
@@ -317,7 +318,7 @@ $('lost').addEventListener('cancel', (event) => event.preventDefault());
 if (navigator.share) {
   $('share-btn').hidden = false;
   $('share-btn').addEventListener('click', () => {
-    navigator.share({ title: 'Code', text: t('share.text'), url: inviteLink() }).catch(() => {});
+    navigator.share({ title: 'Pegs', text: t('share.text'), url: inviteLink() }).catch(() => {});
   });
 }
 
@@ -926,7 +927,7 @@ languagePicker($('lang'), () => {            // write again what the scripts wro
 
 // ── Boot ─────────────────────────────────────────────────────────────────────
 setLobby('idle');
-// Opening an invite link in a tab that already has Code open only changes the hash.
+// Opening an invite link in a tab that already has Pegs open only changes the hash.
 addEventListener('hashchange', () => {
   if (!round && !link && location.hash.length > 1) join(location.hash);
 });

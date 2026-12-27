@@ -2,7 +2,7 @@
 // the app is always current and nothing needs bumping on release. Each response is also
 // saved, and the cache answers when the network can't. The files below are saved at
 // install so the app opens offline straight away; anything else is saved on first use.
-const CACHE = "code-v2";
+const CACHE = "pegs-v1";
 const PRECACHE = [
   "./",
   "./app.js",
@@ -38,7 +38,8 @@ self.addEventListener("install", (event) => {
 
 self.addEventListener("activate", (event) => {
   event.waitUntil((async () => {
-    for (const key of await caches.keys()) if ((key.startsWith("code-") || key.startsWith("mm-")) && key !== CACHE) await caches.delete(key);
+    // Pegs was called MM, then Code.
+    for (const key of await caches.keys()) if (/^(pegs|code|mm)-/.test(key) && key !== CACHE) await caches.delete(key);
     await self.clients.claim();
   })());
 });

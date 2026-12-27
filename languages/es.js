@@ -52,7 +52,7 @@ export default {
     'help.sendCode': 'Envía el código (o el enlace) a tu rival.',
     'help.bot': '¿No tienes con quién jugar? Elige Fácil, Medio o Difícil y pulsa <strong>Jugar contra la máquina</strong>. Juega aquí mismo, en tu navegador.',
     'help.playing': 'Cómo se juega',
-    'help.privacy': 'Code es una página estática. Un servidor público de <a href="https://peerjs.com/" target="_blank" rel="noopener">PeerJS</a> pone en contacto vuestros dos navegadores con el código de la partida; después, los intentos, el chat, el vídeo y el audio viajan directamente entre vosotros por WebRTC. Las partidas, los chats y las llamadas no se graban, y solo se guardan tus ajustes, en este navegador. Como todo mco.dev, esta página cuenta las visitas, sin cookies. Consulta la <a href="https://mco.dev/privacy/#code" target="_blank" rel="noopener">página de privacidad</a>.',
+    'help.privacy': 'Pegs es una página estática. Un servidor público de <a href="https://peerjs.com/" target="_blank" rel="noopener">PeerJS</a> pone en contacto vuestros dos navegadores con el código de la partida; después, los intentos, el chat, el vídeo y el audio viajan directamente entre vosotros por WebRTC. Las partidas, los chats y las llamadas no se graban, y solo se guardan tus ajustes, en este navegador. Como todo mco.dev, esta página cuenta las visitas, sin cookies. Consulta la <a href="https://mco.dev/privacy/#pegs" target="_blank" rel="noopener">página de privacidad</a>.',
     'gotIt': 'Entendido',
     'leave.title': '¿Salir de esta partida?',
     'leave.friend': 'La partida termina para los dos y no se puede retomar.',
@@ -102,8 +102,8 @@ export default {
     'lost.link': 'Se ha cortado la conexión con tu rival. Si sigue ahí, la partida también.',
 
     // Lobby
-    'title': 'Code — descifra el código, estés donde estés',
-    'about.open': 'Acerca de Code',
+    'title': 'Pegs — descifra el código, estés donde estés',
+    'about.open': 'Acerca de Pegs',
     'hero': 'Descifra el código, <em>estés</em> donde estés.',
     'intro': 'Esconde una fila secreta de colores y compite con otra persona por descifrar la del otro. Gana quien use menos intentos. Sin registro ni descargas: crea una partida y comparte el código.',
     'pickLevel': 'Elige un nivel',

@@ -1,6 +1,6 @@
-# Code
+# Pegs
 
-A peer-to-peer code-breaking race for two, played in the browser at [mco.dev/code](https://mco.dev/code/).
+A peer-to-peer code-breaking race for two, played in the browser at [mco.dev/pegs](https://mco.dev/pegs/).
 
 Each player hides a secret row of colored pegs, then both race to crack the other's code. Every guess is scored with exact pegs (right color, right place) and close pegs (right color, wrong place). Fewest tries wins.
 
@@ -25,11 +25,11 @@ was given. A mismatch is shown on the result card.
 Each player's round (including their code) is kept in `sessionStorage`, so a guest can
 reload mid-round and carry on.
 
-This repo is mounted in [mco-gh/mco.dev](https://github.com/mco-gh/mco.dev) as a git submodule at `apps/code`. After pushing a change here, update the submodule pointer there to publish it:
+This repo is mounted in [mco-gh/mco.dev](https://github.com/mco-gh/mco.dev) as a git submodule at `apps/pegs`. After pushing a change here, update the submodule pointer there to publish it:
 
 ```bash
 cd mco.dev
-git submodule update --remote apps/code
+git submodule update --remote apps/pegs
 git commit -am "Update code"
 git push
 ```
@@ -52,8 +52,8 @@ seconds, the app says so instead of waiting forever.
 
 ## License
 
-Code by Marc Cohen is licensed under the [Apache License 2.0](LICENSE). If you
+Pegs by Marc Cohen is licensed under the [Apache License 2.0](LICENSE). If you
 redistribute it or build on it, keep the [NOTICE](NOTICE) file with your copy, as the
 license requires. I'd also appreciate a credit in your README and on any website or app
-you make from it, such as: *Based on [Code](https://github.com/mco-gh/code) by Marc Cohen.*
+you make from it, such as: *Based on [Pegs](https://github.com/mco-gh/pegs) by Marc Cohen.*
 Third-party code and data keep their own licenses, as noted above and in `vendor/`.
