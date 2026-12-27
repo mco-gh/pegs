@@ -52,7 +52,7 @@ seconds, the app says so instead of waiting forever.
 
 ## License
 
-Pegs by Marc Cohen is licensed under the [Apache License 2.0](LICENSE). If you
+Code by Marc Cohen is licensed under the [Apache License 2.0](LICENSE). If you
 redistribute it or build on it, keep the [NOTICE](NOTICE) file with your copy, as the
 license requires. I'd also appreciate a credit in your README and on any website or app
 you make from it, such as: *Based on [Pegs](https://github.com/mco-gh/pegs) by Marc Cohen.*
